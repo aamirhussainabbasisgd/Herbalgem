@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.herbalgem.twa",
+      "sha256_cert_fingerprints": [
+        "0C:64:4E:3B:62:EB:CC:95:4E:6D:94:B8:4A:51:BA:37:82:89:C1:25:31:CB:DC:7A:51:C7:E0:16:F3:97:CC:AB"
+      ]
+    }
+  }
+]
